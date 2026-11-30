@@ -1,0 +1,30 @@
+# Drenthe-Bewust
+
+> Drenthe-Bewust is een gids voor een bewuster leven. Op de site vind je coaches, therapeuten en behandelaars in Drenthe en omgeving voor alternatieve zorg, holistische therapie en welzijn. De aanbieders heten bewust-makers. De site biedt ook een agenda, een kennisbank en inspiratieverhalen.
+
+Aanbieders zitten vooral in Drenthe, met ook enkele in Groningen, Friesland en Overijssel. Je kunt zoeken op naam, methode of klacht, en filteren op woonplaats en afstand.
+
+## Belangrijkste pagina's
+
+- [Home](https://www.drenthe-bewust.nl/): zoek een coaches, therapeuten en behandelaars jou in de buurt
+- [Bewust-makers](https://www.drenthe-bewust.nl/onze-bewust-makers/): alle coaches, therapeuten en behandelaars met profiel, methoden en contactgegevens
+- [Over ons](https://www.drenthe-bewust.nl/over-drenthe-bewust/): missie en de segmenten waarin coaches, therapeuten en behandelaars werken
+- [Agenda](https://www.drenthe-bewust.nl/agenda/): workshops, cursussen en activiteiten voor lichaam, geest en ziel
+- [Kennisbank](https://www.drenthe-bewust.nl/kennisbank/): uitleg over behandelvormen, therapieën en begrippen
+- [Inspiratie](https://www.drenthe-bewust.nl/inspiratie/): verhalen en artikelen van coaches, therapeuten en behandelaars
+
+## Segmenten
+
+Massage, voeding, bewegen, meditatie, expressie, energetisch, coaching, coaching met behulp van dieren, kindgericht en hulp voor huisdieren.
+
+## Meedoen
+
+- [Meld je aan](https://www.drenthe-bewust.nl/meld-je-aan/): word bewust-maker (€150 per jaar, excl. btw) of mee-maker (€50 per jaar, excl. btw)
+- [Mee-makers](https://www.drenthe-bewust.nl/mee-maker/): organisaties die de missie steunen
+- [Contact](https://www.drenthe-bewust.nl/contact/): vragen over de site of het meedoen
+
+## Optioneel
+
+- [Fysiek, voeding en bewegen](https://www.drenthe-bewust.nl/pijler-fysiek/)
+- [Mentaal en coaching](https://www.drenthe-bewust.nl/pijler-mentaal/)
+- [Energie en spirit](https://www.drenthe-bewust.nl/pijler-energie/)
