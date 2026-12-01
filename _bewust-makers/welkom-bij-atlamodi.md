@@ -51,7 +51,7 @@ onderscheid: ""
 voor_wie: ""
 wat_zeggen_clienten: ""
 na_sessie: ""
-gepubliceerd: true
+gepubliceerd: false
 uitgelicht: true
 layout: bewust-maker
 permalink: /bewust-makers/welkom-bij-atlamodi/
