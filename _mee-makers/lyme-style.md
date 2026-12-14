@@ -1,5 +1,5 @@
 ---
-naam: Lyme Style - Medicinale kruiden - Natuurheneeskunde
+naam: Lyme Style - Medicinale kruiden - Natuurgeneeskunde
 logo: /assets/images/mee-makers/carina-logo.png
 website: https://www.lyme-style.com
 beschrijving: Alles wat je wil je weten over de ziekte van Lyme en wat je zelf kan doen.
