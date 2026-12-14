@@ -1,7 +1,7 @@
 ---
 titel: Wat als je lichaam je iets probeert te vertellen?
 datum: 2026-12-14
-auteur: Marcella van den Burg
+auteur: Marcella van den Burg - NEI & Reiki therapie, Praktijk de Kezel
 concept: false
 layout: inspiratie-artikel
 ---
