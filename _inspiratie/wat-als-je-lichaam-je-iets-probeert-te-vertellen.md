@@ -90,3 +90,5 @@ En misschien is een moeilijke of pijnlijke periode niet alleen iets waar je zo s
 **Niet iedere klacht brengt je automatisch een les. Maar iedere periode biedt wel de mogelijkheid om iets nieuws over jezelf te ontdekken.**
 
 En soms begint die ontdekking gewoon met even stilstaan en luisteren naar wat je lichaam je te vertellen heeft.
+
+Bijdrage van Marcella van den Burg, [Praktijk de Kezel](www.praktijkdekezel.nl)
