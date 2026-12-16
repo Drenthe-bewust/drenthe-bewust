@@ -1,10 +1,9 @@
 name: Dagelijkse profielupdate
 
+# De dagelijkse build van 22:00 staat nu in netlify/functions/dagelijkse-build.js
+# (GitHub-planning is onbetrouwbaar qua tijd). Deze workflow blijft handmatig te starten.
 on:
-  schedule:
-    # Elke dag om 22:00 Nederlandse tijd (20:00 UTC, zomer) / 21:00 UTC (winter)
-    - cron: '0 20 * * *'
-  workflow_dispatch:  # ook handmatig te starten via GitHub → Actions
+  workflow_dispatch:  # via GitHub → Actions
 
 jobs:
   trigger-netlify:
