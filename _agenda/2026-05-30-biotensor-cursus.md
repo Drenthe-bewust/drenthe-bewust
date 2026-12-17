@@ -1,5 +1,5 @@
 ---
-titel: (23 januarie 2027!) Kennismaking met de biotensor en/of de pendel en het
+titel: (23 januari 2027) Kennismaking met de biotensor en/of de pendel en het
   praktische gebruik voor moeders
 datum: 2027-01-23
 tijdstip: 09:30 inloop, start 10:00 tot 16:30 uur
