@@ -119,14 +119,15 @@
   (function () {
     var balk = document.createElement('div');
     balk.className = 'db-publiceerbalk';
-    balk.innerHTML = '<span>💾 <strong>Opslaan</strong> = online om 22:00 (uit = concept) · <strong>Terug zonder opslaan</strong> = weggooien</span>' +
-      '<button type="button">⚡ Direct online (build)</button>' +
+    balk.innerHTML = '<span>💾 <strong>Opslaan</strong> = gratis en onbeperkt, nog niet online · <strong>Terug zonder opslaan</strong> = weggooien</span>' +
+      '<span>🚀 <strong>Publiceren</strong>: klik pas als alles klaar is. Kost 1 build (ongeveer 15 credits).</span>' +
+      '<button type="button">🚀 Publiceer alle wijzigingen</button>' +
       '<a href="https://raw.githubusercontent.com/Drenthe-bewust/drenthe-bewust-site/main/HANDLEIDING_MODERATIE_SIMPEL.md" target="_blank" style="color: var(--groen-donker); text-decoration: none; font-weight: 700; padding: 0.4rem 1.1rem; background: #fff; border: 2px solid var(--groen); border-radius: 50px; display: inline-block; font-size: 0.85rem; cursor: pointer;">📖 Handleiding</a>' +
       '<span class="db-status"></span>';
     var knop = balk.querySelector('button');
     var status = balk.querySelector('.db-status');
     knop.addEventListener('click', async function () {
-      if (!confirm('Dit start een build om de site direct te updaten.\nWeet je zeker dat je dit nu wilt doen?')) return;
+      if (!confirm('Dit publiceert alle opgeslagen wijzigingen en kost 1 build (ongeveer 15 credits).\nZijn alle wijzigingen klaar?')) return;
       var gebruiker = window.netlifyIdentity && netlifyIdentity.currentUser();
       if (!gebruiker) { status.textContent = '❌ Log eerst in op het beheerpaneel.'; return; }
       knop.disabled = true; status.textContent = 'Bezig…';
